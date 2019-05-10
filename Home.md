@@ -14,6 +14,7 @@ https://github.com/masakage/algorithm/tree/master/docs
 疑似言語の実行については、 SARA　を利用させて頂いております。
 http://mimumimu.net/software/#SARA
 
+
 注意事項
 繰り返しを括る場合は、□　を利用すること
 2次元配列の宣言は、Kuku[3][5]　ではなく、Kuku [3,6]　と記述すること
