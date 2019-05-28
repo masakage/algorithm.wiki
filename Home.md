@@ -7,6 +7,12 @@ https://github.com/masakage/algorithm/blob/master/2019_%E5%89%8D%E6%9C%9F_%E3%82
 ・コンテンツフォルダ
 https://github.com/masakage/algorithm/tree/master/src
 
+・疑似言語コンテンツフォルダ
+https://github.com/masakage/algorithm/tree/master/src
+
+・C#　でのコンテンツフォルダ
+https://github.com/masakage/algorithm/tree/master/csharp
+
 ・授業ドキュメント
 https://github.com/masakage/algorithm/tree/master/docs
 
